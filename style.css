@@ -100,6 +100,9 @@ header{
     font-weight: bold;
     transition: 0.3;
     font-family:cursive;
+    animation-name: myanimation;
+    animation-duration: 5s;
+    animation-delay: 5s;
 }
 .btn2{
     background-color: #a78bfa;
@@ -111,6 +114,9 @@ header{
     transition: 0.3;
     font-family:cursive;
     margin-left:30px;
+    animation-name: myanimation;
+    animation-duration: 5s;
+    animation-delay: 10s;
 }
 .btn:hover{
     background-color:darkcyan;
@@ -179,8 +185,14 @@ section p{
 }
 .contact a{
     text-decoration: none;
-    color: white;
+    color: cyan;
 }
+
+/*animation*/
+@keyframes myanimation{
+    from {background-color: #a78bfa;color: white;} to {background-color: rgb(226, 209, 114);color: black;}
+}
+
 
 /* responsive */
 
