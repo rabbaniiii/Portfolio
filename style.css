@@ -11,6 +11,9 @@ header{
     padding: 25px 10%;
     border-bottom: 1px solid #91B7D5;
     background-color:#202a35;
+    position:sticky;
+    top:0;
+    z-index: index 1000;
 }
 .navbar{
     display:flex;
