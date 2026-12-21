@@ -88,6 +88,9 @@ header{
     letter-spacing: 2px;
     margin-bottom: 30px;
 }
+.btnx{
+    margin-top: 80px;
+}
 .btn{
     background-color: #a78bfa;
     text-decoration: none;
@@ -98,7 +101,22 @@ header{
     transition: 0.3;
     font-family:cursive;
 }
+.btn2{
+    background-color: #a78bfa;
+    text-decoration: none;
+    color:white;
+    border-radius: 15px;
+    padding:13px 20px;
+    font-weight: bold;
+    transition: 0.3;
+    font-family:cursive;
+    margin-left:30px;
+}
 .btn:hover{
+    background-color:darkcyan;
+    color: black;
+}
+.btn2:hover{
     background-color:darkcyan;
     color: black;
 }
@@ -206,6 +224,19 @@ section p{
     }
     .contact ul{
         flex-direction: column;
+    }
+    .btn{
+        padding:5px 2px;
+        margin:5px 2px;
+    }
+    .btn2{
+        padding:5px 2px;
+        margin:5px 2px;        
+    } 
+    .btnx{
+        display:flex;
+        flex-direction: column;
+        gap:20px;
     }
 
 }
