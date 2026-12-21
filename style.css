@@ -103,6 +103,7 @@ header{
     animation-name: myanimation;
     animation-duration: 5s;
     animation-delay: 5s;
+    poisition:relative;
 }
 .btn2{
     background-color: #a78bfa;
@@ -117,6 +118,7 @@ header{
     animation-name: myanimation;
     animation-duration: 5s;
     animation-delay: 10s;
+    poisition:relative;
 }
 .btn:hover{
     background-color:darkcyan;
