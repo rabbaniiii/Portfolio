@@ -42,8 +42,9 @@ header{
     flex-wrap: wrap;
 }
 .logo h1{
-    color:bisque;
-    font-family: monospace;
+    color:beige;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 0px 0px 6px rgba(255,255,255,0.7);
 }
 .logo img{
     width: 60px;
@@ -65,6 +66,12 @@ header{
 }
 .hero_content{
     width: 600px;
+    animation-name: floating;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate;
+    transition: 0.3s;
 }
 .intro{
     color:#91B7D5;
@@ -85,6 +92,14 @@ header{
     margin-bottom: 20px;
     font-family: monospace;
 }
+.fly{
+    display: inline-block;
+    animation-name: butterfly;
+    animation-duration: 8s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    transition: 0.3s;
+}
 .description{
     color:bisque;
     font-family:monospace;
@@ -95,41 +110,46 @@ header{
     margin-top: 80px;
 }
 .btn{
+    display: inline-block;
     background-color: #a78bfa;
     text-decoration: none;
     color:white;
     border-radius: 15px;
     padding:13px 20px;
     font-weight: bold;
-    transition: 0.3;
+    transition: 0.3s;
+    transition-timing-function:ease-in;
     font-family:cursive;
     animation-name: myanimation;
     animation-duration: 5s;
     animation-delay: 5s;
-    poisition:relative;
+    
 }
 .btn2{
+    display: inline-block;
     background-color: #a78bfa;
     text-decoration: none;
     color:white;
     border-radius: 15px;
     padding:13px 20px;
     font-weight: bold;
-    transition: 0.3;
+    transition: 0.3s;
     font-family:cursive;
     margin-left:30px;
     animation-name: myanimation;
-    animation-duration: 5s;
+    animation-duration: 3s;
     animation-delay: 10s;
-    poisition:relative;
+    transition-timing-function: ease-in;
 }
 .btn:hover{
     background-color:darkcyan;
     color: black;
+    transform: scale(1.2);
 }
 .btn2:hover{
     background-color:darkcyan;
     color: black;
+    transform: scale(1.2);
 }
 .photo img{
     height: 350px;
@@ -137,6 +157,15 @@ header{
     object-fit:cover;
     border-radius: 60%;
     border: 5px solid #91B7D5;
+}
+.photo{
+    
+    
+    animation-duration: 5s;
+    transition-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    transition: 0.3s;
 }
 
 /* common section */
@@ -196,6 +225,35 @@ section p{
 /*animation*/
 @keyframes myanimation{
     from {background-color: #a78bfa;color: white;} to {background-color: rgb(226, 209, 114);color: black;}
+    from{border:0px;} to {border: 2px outset white;}
+}
+@keyframes floating{
+    from{translate: 0px -10px;} to{translate: 0px 15px;}
+}
+@keyframes butterfly{
+ 0%, 100% {
+    translate: 0px 0px;       /* Starting spot in your title */
+    rotate: 0deg;
+  }
+  18% {
+    translate: 15px -30px;    /* Lifts off upward */
+    rotate: -10deg;
+  }
+  38% {
+    translate: 95px -42px;    /* Arcs high partway toward your photo */
+    rotate: 12deg;
+  }
+  58% {
+    translate: 115px 8px;     /* Dips lower in a gentle loop (stays clear of photo) */
+    rotate: 18deg;
+  }
+  78% {
+    translate: 35px 18px;     /* Sweeps underneath on the return trip */
+    rotate: -14deg;
+  }
+}
+@keyframes floatingimg{
+    from{translate: 0px -20px;} to{translate: 0px 25px;}
 }
 
 
