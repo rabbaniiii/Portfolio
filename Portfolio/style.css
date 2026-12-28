@@ -1,0 +1,322 @@
+*{
+    margin:0;
+    padding:0;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: #202a35;
+    color: #E5EAF0;
+    font-family: Arial, sans-serif;
+}
+header{
+    padding: 25px 10%;
+    border-bottom: 1px solid #91B7D5;
+    background-color:#202a35;
+    position:sticky;
+    top:0;
+    z-index: index 1000;
+}
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:20px;
+}
+.nav_links{
+    display:flex;
+    flex-wrap: wrap;
+    gap:30px;
+    list-style-type: none;
+}
+.nav_links a{
+    text-decoration: none;
+    color:bisque;
+    transition: 0.3;
+}
+.nav_links a:hover{
+    color:darkcyan;
+}
+.logo{
+    display:flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+.logo h1{
+    color:beige;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 0px 0px 6px rgba(255,255,255,0.7);
+}
+.logo img{
+    width: 60px;
+    height:50px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+/* hero section */
+
+.hero{
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:60px 12%;
+    gap:50px;
+    background-image: url("image/bg.jpeg");
+    background-size: cover;
+    scroll-margin-top: 20px;
+}
+.hero_content{
+    width: 600px;
+    animation-name: floating;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate;
+    transition: 0.3s;
+}
+.intro{
+    color:#91B7D5;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+    font-family:cursive;
+}
+.hero h1{
+    color:bisque;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    font-family: cursive;
+    font-size: 30px;
+}
+.hero h2{
+    color: #91B7D5;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+    font-family: monospace;
+}
+.fly{
+    display: inline-block;
+    animation-name: butterfly;
+    animation-duration: 8s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    transition: 0.3s;
+}
+.description{
+    color:bisque;
+    font-family:monospace;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+.btnx{
+    margin-top: 80px;
+}
+.btn{
+    display: inline-block;
+    background-color: #a78bfa;
+    text-decoration: none;
+    color:white;
+    border-radius: 15px;
+    padding:13px 20px;
+    font-weight: bold;
+    transition: 0.3s;
+    transition-timing-function:ease-in;
+    font-family:cursive;
+    animation-name: myanimation;
+    animation-duration: 5s;
+    animation-delay: 5s;
+    
+}
+.btn2{
+    display: inline-block;
+    background-color: #a78bfa;
+    text-decoration: none;
+    color:white;
+    border-radius: 15px;
+    padding:13px 20px;
+    font-weight: bold;
+    transition: 0.3s;
+    font-family:cursive;
+    margin-left:30px;
+    animation-name: myanimation;
+    animation-duration: 3s;
+    animation-delay: 10s;
+    transition-timing-function: ease-in;
+}
+.btn:hover{
+    background-color:darkcyan;
+    color: black;
+    transform: scale(1.2);
+}
+.btn2:hover{
+    background-color:darkcyan;
+    color: black;
+    transform: scale(1.2);
+}
+.photo img{
+    height: 350px;
+    width: 300px;
+    object-fit:cover;
+    border-radius: 60%;
+    border: 5px solid #91B7D5;
+}
+.photo{
+    
+    
+    animation-duration: 5s;
+    transition-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    transition: 0.3s;
+}
+
+/* common section */
+
+section:not(.hero){
+        padding:80px 12%;
+        border-top: 1px solid #96a8bc;
+        scroll-margin-top: 80px;
+}
+
+section h2{
+    font-family:monospace;
+    color:#91B7D5;
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+section p{
+    font-family: cursive;
+    color: bisque;
+    font-size: 18px;
+}
+
+.project ul{
+    list-style-type: none;
+}
+.project li{
+    color: beige;
+    font-family: cursive;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.project a{
+    text-decoration: none;
+}
+
+.contact ul{
+    list-style-type: none;
+    padding-left: 25px ;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+}
+.contact li{
+    text-decoration: none;
+    color:beige;
+    font-family: cursive;
+    margin-bottom: 10px;
+    font-size: 18px;
+    
+}
+.contact a{
+    text-decoration: none;
+    color: cyan;
+}
+
+/*animation*/
+@keyframes myanimation{
+    from {background-color: #a78bfa;color: white;} to {background-color: rgb(226, 209, 114);color: black;}
+    from{border:0px;} to {border: 2px outset white;}
+}
+@keyframes floating{
+    from{translate: 0px -10px;} to{translate: 0px 15px;}
+}
+@keyframes butterfly{
+ 0%, 100% {
+    translate: 0px 0px;       /* Starting spot in your title */
+    rotate: 0deg;
+  }
+  18% {
+    translate: 15px -30px;    /* Lifts off upward */
+    rotate: -10deg;
+  }
+  38% {
+    translate: 95px -42px;    /* Arcs high partway toward your photo */
+    rotate: 12deg;
+  }
+  58% {
+    translate: 115px 8px;     /* Dips lower in a gentle loop (stays clear of photo) */
+    rotate: 18deg;
+  }
+  78% {
+    translate: 35px 18px;     /* Sweeps underneath on the return trip */
+    rotate: -14deg;
+  }
+}
+@keyframes floatingimg{
+    from{translate: 0px -20px;} to{translate: 0px 25px;}
+}
+
+
+/* responsive */
+
+@media (max-width: 768px){
+    header{
+        padding:20px 6%
+    }
+    .navbar{
+        justify-content: center;
+    }
+    .nav_links{
+        justify-content: center;
+        gap:15px;
+    }
+    .hero{
+        flex-direction: column-reverse;
+        text-align: center;
+        padding:6%;
+        min-height: 30vh;
+        background-size: cover;
+    }
+    .hero_content{
+        width: 250px;
+    }
+    .hero h1{
+        font-size: 25px;
+    }
+   .hero h2{
+    font-size: 15px;
+   }
+   .description{
+    font-size: 15px;
+    
+   }
+    .photo img{
+        height: 250px;
+        width: 250px;
+    }
+    .section:not(.hero){
+        padding:6%;
+    }
+    .contact ul{
+        flex-direction: column;
+    }
+    .btn{
+        padding:5px 2px;
+        margin:5px 2px;
+    }
+    .btn2{
+        padding:5px 2px;
+        margin:5px 2px;        
+    } 
+    .btnx{
+        display:flex;
+        flex-direction: column;
+        gap:20px;
+    }
+
+}
